@@ -1,0 +1,19 @@
+# исходные переписки и локальные результаты
+/data
+/results/
+*.csv
+*.jsonl
+*.zip
+*.log
+*.pkl
+catboost_info/
+
+# окружение и настройки IDE
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
